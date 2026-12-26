@@ -1,7 +1,5 @@
 # Composer
 
-See what your coding agent built. While it writes the code, it keeps a diagram of your system up to date.
-
 [![GitHub stars](https://img.shields.io/github/stars/OliverGrabner/composer-mcp?style=flat-square&logo=github&logoColor=white&label=stars&labelColor=262522&color=262522)](https://github.com/OliverGrabner/composer-mcp)
 [![MCP compatible](https://img.shields.io/badge/MCP_compatible-262522?style=flat-square&logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-262522?style=flat-square&logo=claude&logoColor=white)](https://www.usecomposer.com/docs/connect/claude)
@@ -13,6 +11,8 @@ See what your coding agent built. While it writes the code, it keeps a diagram o
 [![Antigravity](https://img.shields.io/badge/Antigravity-262522?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMjEuNzUxIDIyLjYwN2MxLjM0IDEuMDA1IDMuMzUuMzM1IDEuNTA4LTEuNTA4QzE3LjczIDE1Ljc0IDE4LjkwNCAxIDEyLjAzNyAxIDUuMTcgMSA2LjM0MiAxNS43NC44MTUgMjEuMWMtMi4wMSAyLjAwOS4xNjcgMi41MTEgMS41MDcgMS41MDYgNS4xOTItMy41MTcgNC44NTctOS43MTQgOS43MTUtOS43MTQgNC44NTcgMCA0LjUyMiA2LjE5NyA5LjcxNCA5LjcxNXoiLz48L3N2Zz4%3D&logoColor=white)](https://www.usecomposer.com/docs/connect/antigravity)
 
 ![Claude Code draws a repo in Composer. Asked to send emails in the background, it adds a queue, and the queue appears on the diagram.](demo.gif)
+
+See what your coding agent built. While it writes the code, it keeps a diagram of your system up to date.
 
 [Open an example](https://www.usecomposer.com/s/lsecSRb8YLZwc_6oQXJ_2w), no account needed.
 
