@@ -23,10 +23,10 @@
 Paste this into your coding agent:
 
 ```
-Use curl to read https://www.usecomposer.com/agents.md, connect Composer, then draw this repo in it.
+Draw this repo in Composer: use curl to read https://www.usecomposer.com/agents.md, then send the architecture to usecomposer.com: its parts, their tech, endpoints, tables and file paths, and how they connect. No source code or secrets.
 ```
 
-It connects Composer, tells you where to sign in, and draws your repo while you watch.
+Your agent gives you a link and draws your repo while you watch, no account needed. Select "Keep it" to sign in and save the diagram. Otherwise it expires in a week.
 
 <details>
 <summary>Set it up yourself</summary>
@@ -55,7 +55,7 @@ Then ask your agent: "Draw this repo in Composer".
 
 </details>
 
-After that, just keep working. When a task changes the system, your agent updates the diagram and tells you what is new.
+Once your agent is connected, just keep working. When a task changes the system, your agent updates the diagram and tells you what is new.
 
 If it forgets, add this to your `CLAUDE.md` or `AGENTS.md`:
 
