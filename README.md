@@ -32,10 +32,11 @@ It connects Composer, tells you where to sign in, and draws your repo while you 
 **Claude Code**
 
 ```bash
-claude mcp add --transport http --scope user composer https://mcp.usecomposer.com
+claude plugin marketplace add OliverGrabner/composer-mcp
+claude plugin install composer@usecomposer
 ```
 
-Then run `/mcp`, select **composer** and choose **Authenticate**.
+Then run `/mcp`, select **composer** and choose **Authenticate**. The plugin also reminds Claude of the diagram while it writes code, and `/composer` gives you the link.
 
 **Codex**
 

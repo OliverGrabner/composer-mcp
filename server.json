@@ -1,20 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.OliverGrabner/composer",
-  "description": "Give your AI coding agent an architecture canvas to design and evolve diagrams.",
+  "title": "Composer",
+  "description": "Your coding agent draws your system, and keeps the diagram up to date while it works.",
   "repository": {
-    "url": "https://github.com/olivergrabner/composer-mcp",
+    "url": "https://github.com/OliverGrabner/composer-mcp",
     "source": "github"
   },
-  "version": "0.1.6",
-  "packages": [
+  "version": "0.2.0",
+  "remotes": [
     {
-      "registryType": "npm",
-      "identifier": "@usecomposer/mcp",
-      "version": "0.1.6",
-      "transport": {
-        "type": "stdio"
-      }
+      "type": "streamable-http",
+      "url": "https://mcp.usecomposer.com"
     }
   ]
 }

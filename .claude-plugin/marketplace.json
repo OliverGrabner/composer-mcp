@@ -1,0 +1,12 @@
+{
+  "name": "usecomposer",
+  "description": "Composer for Claude Code",
+  "owner": { "name": "Composer", "url": "https://usecomposer.com" },
+  "plugins": [
+    {
+      "name": "composer",
+      "source": "./",
+      "description": "Keeps the diagram of your system up to date while Claude works."
+    }
+  ]
+}
