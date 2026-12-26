@@ -1,262 +1,80 @@
-<p align="center">
-  <img src="https://github.com/OliverGrabner/composer-mcp/raw/main/demo.gif" alt="Composer demo" />
-</p>
+# Composer
 
-<p align="center">
-  <img src="https://usecomposer.com/logo_warm_trio_no_bg.svg" width="14" alt="Composer logo" />
-  <strong>Composer MCP Server</strong>
-</p>
+See what your coding agent built. While it writes the code, it keeps a diagram of your system up to date.
 
-<p align="center">
-  Give your AI coding agent an architecture canvas.<br/>
-  Design, visualize, and evolve software architecture diagrams - right from your IDE.
-</p>
+[![GitHub stars](https://img.shields.io/github/stars/OliverGrabner/composer-mcp?style=flat-square&logo=github&logoColor=white&label=stars&labelColor=262522&color=262522)](https://github.com/OliverGrabner/composer-mcp)
+[![MCP compatible](https://img.shields.io/badge/MCP_compatible-262522?style=flat-square&logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-262522?style=flat-square&logo=claude&logoColor=white)](https://www.usecomposer.com/docs/connect/claude)
+[![Codex](https://img.shields.io/badge/Codex-262522?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNOC4wODYuNDU3YTYuMTA1IDYuMTA1IDAgMDEzLjA0Ni0uNDE1YzEuMzMzLjE1MyAyLjUyMS43MiAzLjU2NCAxLjdhLjExNy4xMTcgMCAwMC4xMDcuMDI5YzEuNDA4LS4zNDYgMi43NjItLjIyNCA0LjA2MS4zNjZsLjA2My4wMy4xNTQuMDc2YzEuMzU3LjcwMyAyLjMzIDEuNzcgMi45MTggMy4xOTguMjc4LjY3OS40MTggMS4zODguNDIxIDIuMTI2YTUuNjU1IDUuNjU1IDAgMDEtLjE4IDEuNjMxLjE2Ny4xNjcgMCAwMC4wNC4xNTUgNS45ODIgNS45ODIgMCAwMTEuNTc4IDIuODkxYy4zODUgMS45MDEtLjAxIDMuNjE1LTEuMTgzIDUuMTRsLS4xODIuMjJhNi4wNjMgNi4wNjMgMCAwMS0yLjkzNCAxLjg1MS4xNjIuMTYyIDAgMDAtLjEwOC4xMDJjLS4yNTUuNzM2LS41MTEgMS4zNjQtLjk4NyAxLjk5Mi0xLjE5OSAxLjU4Mi0yLjk2MiAyLjQ2Mi00Ljk0OCAyLjQ1MS0xLjU4My0uMDA4LTIuOTg2LS41ODctNC4yMS0xLjczNmEuMTQ1LjE0NSAwIDAwLS4xNC0uMDMyYy0uNTE4LjE2Ny0xLjA0LjE5MS0xLjYwNC4xODVhNS45MjQgNS45MjQgMCAwMS0yLjU5NS0uNjIyIDYuMDU4IDYuMDU4IDAgMDEtMi4xNDYtMS43ODFjLS4yMDMtLjI2OS0uNDA0LS41MjItLjU1MS0uODIxYTcuNzQgNy43NCAwIDAxLS40OTUtMS4yODMgNi4xMSA2LjExIDAgMDEtLjAxNy0zLjA2NC4xNjYuMTY2IDAgMDAuMDA4LS4wNzQuMTE1LjExNSAwIDAwLS4wMzctLjA2NCA1Ljk1OCA1Ljk1OCAwIDAxLTEuMzgtMi4yMDIgNS4xOTYgNS4xOTYgMCAwMS0uMzMzLTEuNTg5IDYuOTE1IDYuOTE1IDAgMDEuMTg4LTIuMTMyYy40NS0xLjQ4NCAxLjMwOS0yLjY0OCAyLjU3Ny0zLjQ5My4yODItLjE4OC41NS0uMzM0LjgwMi0uNDM4LjI4Ni0uMTIuNTczLS4yMi44NjEtLjMwNGEuMTI5LjEyOSAwIDAwLjA4Ny0uMDg3QTYuMDE2IDYuMDE2IDAgMDE1LjYzNSAyLjMxQzYuMzE1IDEuNDY0IDcuMTMyLjg0NiA4LjA4Ni40NTd6bS0uODA0IDcuODVhLjg0OC44NDggMCAwMC0xLjQ3My44NDJsMS42OTQgMi45NjUtMS42ODggMi44NDhhLjg0OS44NDkgMCAwMDEuNDYuODY0bDEuOTQtMy4yNzJhLjg0OS44NDkgMCAwMC4wMDctLjg1NGwtMS45NC0zLjM5M3ptNS40NDYgNi4yNGEuODQ5Ljg0OSAwIDAwMCAxLjY5NWg0Ljg0OGEuODQ5Ljg0OSAwIDAwMC0xLjY5NmgtNC44NDh6Ii8%2BPC9zdmc%2B&logoColor=white)](https://www.usecomposer.com/docs/connect/codex)
+[![Cursor](https://img.shields.io/badge/Cursor-262522?style=flat-square&logo=cursor&logoColor=white)](https://www.usecomposer.com/docs/connect/cursor)
+[![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-262522?style=flat-square&logo=githubcopilot&logoColor=white)](https://www.usecomposer.com/docs/connect/copilot)
+[![Windsurf](https://img.shields.io/badge/Windsurf-262522?style=flat-square&logo=windsurf&logoColor=white)](https://www.usecomposer.com/docs/connect/windsurf)
+[![OpenCode](https://img.shields.io/badge/OpenCode-262522?style=flat-square&logo=opencode&logoColor=white)](https://www.usecomposer.com/docs/connect/opencode)
+[![Antigravity](https://img.shields.io/badge/Antigravity-262522?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMjEuNzUxIDIyLjYwN2MxLjM0IDEuMDA1IDMuMzUuMzM1IDEuNTA4LTEuNTA4QzE3LjczIDE1Ljc0IDE4LjkwNCAxIDEyLjAzNyAxIDUuMTcgMSA2LjM0MiAxNS43NC44MTUgMjEuMWMtMi4wMSAyLjAwOS4xNjcgMi41MTEgMS41MDcgMS41MDYgNS4xOTItMy41MTcgNC44NTctOS43MTQgOS43MTUtOS43MTQgNC44NTcgMCA0LjUyMiA2LjE5NyA5LjcxNCA5LjcxNXoiLz48L3N2Zz4%3D&logoColor=white)](https://www.usecomposer.com/docs/connect/antigravity)
 
-<p align="center">
-  <a href="https://www.npmjs.com/package/@usecomposer/mcp"><img src="https://img.shields.io/npm/v/@usecomposer/mcp?color=D27754&label=npm" alt="npm version" /></a>
-  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License" /></a>
-  <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-compatible-green.svg" alt="MCP Compatible" /></a>
-</p>
+![Claude Code draws a repo in Composer. Asked to send emails in the background, it adds a queue, and the queue appears on the diagram.](demo.gif)
 
----
+[Open an example](https://www.usecomposer.com/s/lsecSRb8YLZwc_6oQXJ_2w), no account needed.
 
-**Composer** is a visual system design tool that lets AI coding agents create and modify interactive architecture diagrams through [MCP (Model Context Protocol)](https://modelcontextprotocol.io). Your agent gets tools to add services, databases, queues, and connections, and you get a live canvas at [usecomposer.com](https://usecomposer.com) that updates in real-time.
+## Set up
+
+Paste this into your coding agent:
 
 ```
-Your IDE  <-->  MCP Server (this package)  <-->  Composer API  <-->  Your Diagram
+Use curl to read https://www.usecomposer.com/agents.md, connect Composer, then draw this repo in it.
 ```
 
-## Getting Started
+It connects Composer, tells you where to sign in, and draws your repo while you watch.
 
-### Connect your IDE
+<details>
+<summary>Set it up yourself</summary>
 
-**Claude Code:**
+**Claude Code**
 
 ```bash
-claude mcp add --transport http composer https://mcp.usecomposer.com
+claude mcp add --transport http --scope user composer https://mcp.usecomposer.com
 ```
 
-**Cursor** — create `.cursor/mcp.json` in your project root:
+Then run `/mcp`, select **composer** and choose **Authenticate**.
 
-```json
-{
-  "mcpServers": {
-    "composer": {
-      "type": "http",
-      "url": "https://mcp.usecomposer.com"
-    }
-  }
-}
-```
-
-Your browser will open for authorization on first use.
-
-<details>
-<summary><strong>Claude Code</strong></summary>
+**Codex**
 
 ```bash
-claude mcp add --transport http composer https://mcp.usecomposer.com
+codex mcp add composer --url https://mcp.usecomposer.com
+codex mcp login composer
 ```
+
+**Other agents**
+
+Add `https://mcp.usecomposer.com` as a remote MCP server. There are steps for [Cursor](https://www.usecomposer.com/docs/connect/cursor), [VS Code](https://www.usecomposer.com/docs/connect/vscode), [Windsurf](https://www.usecomposer.com/docs/connect/windsurf), [OpenCode](https://www.usecomposer.com/docs/connect/opencode) and [the Claude app](https://www.usecomposer.com/docs/connect/claude).
+
+Then ask your agent: "Draw this repo in Composer".
 
 </details>
 
-<details>
-<summary><strong>Cursor</strong></summary>
+After that, just keep working. When a task changes the system, your agent updates the diagram and tells you what is new.
 
-Create `.cursor/mcp.json` in your project root:
+If it forgets, add this to your `CLAUDE.md` or `AGENTS.md`:
 
-```json
-{
-  "mcpServers": {
-    "composer": {
-      "type": "http",
-      "url": "https://mcp.usecomposer.com"
-    }
-  }
-}
 ```
-
-</details>
-
-<details>
-<summary><strong>Codex</strong></summary>
-
-```bash
-codex mcp add composer -- npx -y @usecomposer/mcp --stdio
+The architecture diagram of this repo is in Composer. When a task adds, removes or
+reconnects components, or changes what one does, call Composer's update_diagram before
+your last answer, and end it with the line it returns.
 ```
-
-</details>
-
-<details>
-<summary><strong>VS Code (Copilot Chat)</strong></summary>
-
-Create `.vscode/mcp.json` in your project root:
-
-```json
-{
-  "servers": {
-    "composer": {
-      "type": "http",
-      "url": "https://mcp.usecomposer.com"
-    }
-  }
-}
-```
-
-</details>
-
-<details>
-<summary><strong>VS Code (Cline)</strong></summary>
-
-Open Cline sidebar > Settings (gear icon) > MCP Servers > Add Remote Server:
-
-```json
-{
-  "mcpServers": {
-    "composer": {
-      "type": "http",
-      "url": "https://mcp.usecomposer.com"
-    }
-  }
-}
-```
-
-</details>
-
-<details>
-<summary><strong>VS Code (Continue)</strong></summary>
-
-Add to `.continue/config.yaml`:
-
-```yaml
-mcpServers:
-  - name: composer
-    url: https://mcp.usecomposer.com
-```
-
-</details>
-
-<details>
-<summary><strong>Windsurf</strong></summary>
-
-Add to `~/.codeium/windsurf/mcp_config.json`:
-
-```json
-{
-  "mcpServers": {
-    "composer": {
-      "serverUrl": "https://mcp.usecomposer.com"
-    }
-  }
-}
-```
-
-> **Note:** Windsurf uses `"serverUrl"` instead of `"url"`.
-
-</details>
-
-<details>
-<summary><strong>OpenCode</strong></summary>
-
-Create `opencode.json` in your project root:
-
-```json
-{
-  "mcp": {
-    "composer": {
-      "type": "remote",
-      "url": "https://mcp.usecomposer.com"
-    }
-  }
-}
-```
-
-</details>
 
 ## Tools
 
-### Diagram Management
+| Tool | What your agent does with it |
+| --- | --- |
+| `create_diagram` | Starts a diagram for a repo |
+| `get_diagram` | Reads the system and its latest changes before planning a new one |
+| `update_diagram` | Draws what a task changed, and why |
+| `check_code` | Finds where the code and the diagram disagree |
+| `show_diagram` | Shows the diagram in the chat, where the app supports it |
+| `list_diagrams` | Finds your diagrams |
 
-| Tool | Description |
-|------|-------------|
-| `list_diagrams` | List all your diagrams. Call this first to find which diagram to work on |
-| `create_diagram` | Create a new diagram and auto-select it for this session |
-| `select_diagram` | Select which diagram to work on for this session |
-| `rename_diagram` | Rename the currently selected diagram |
+## Your code
 
-> **Note:** Call `list_diagrams` then `select_diagram` (or `create_diagram`) before using other tools.
+Your agent reads it, and sends Composer only the drawing: names, descriptions, endpoints, tables, connections and file paths.
 
-### Read
-
-| Tool | Description |
-|------|-------------|
-| `get_graph` | Get the full architecture diagram - all nodes and edges |
-| `get_node` | Get details for a single node including connected edges |
-| `search_graph` | Search nodes and edges by keyword |
-| `get_screenshot` | Get a PNG thumbnail of the diagram from the last auto-save |
-
-### Write
-
-| Tool | Description |
-|------|-------------|
-| `upsert_node` | Create or update a node (service, database, queue, etc.) |
-| `upsert_edge` | Create or update a connection between two nodes |
-| `define_api` | Define API endpoints on a backend service node |
-| `delete_element` | Delete a node or edge from the diagram |
-| `link_path` | Link a node to a file or folder in your codebase |
-
-### Plan & Verify
-
-| Tool | Description |
-|------|-------------|
-| `verify_diagram` | Check for issues like missing endpoints or orphaned nodes |
-| `plan_import` | Step-by-step workflow for importing an existing codebase |
-| `get_guide` | Reference guide for node types, protocols, and best practices |
-
-### Node Types
-
-`client` · `frontend` · `backend` · `database` · `cache` · `queue` · `storage` · `external`
-
-### Edge Protocols
-
-`REST` · `gRPC` · `GraphQL` · `WebSocket` · `TCP` · `UDP` · `async` · `event` · `internal`
-
-## Example Prompts
-
-Once connected, try asking your AI agent:
-
-| Prompt | What it does |
-|--------|-------------|
-| *"Import this codebase into Composer"* | Scans your repo and builds the architecture diagram |
-| *"Create a new Composer diagram called Backend Architecture"* | Creates and auto-selects a new diagram |
-| *"Add a Redis cache between the API and the database in Composer"* | Adds a new node and edges to the diagram |
-| *"Add analytics monitoring to the Composer diagram"* | Adds observability nodes and connections |
-| *"Update the APIs I defined in Composer"* | Refreshes endpoint definitions on backend nodes |
-| *"Verify my Composer diagram"* | Checks for missing endpoints, orphaned nodes, etc. |
-| *"Link each Composer node to its source code"* | Associates diagram nodes with file paths |
-
-## How It Works
-
-Authentication is handled via OAuth 2.1 — your browser opens for a one-time consent flow, and you're connected. Tool calls are proxied to the Composer API at `mcp.usecomposer.com`. Your diagram data lives on Composer's servers. The MCP server itself is stateless.
-
-Changes made through MCP are immediately visible on the [Composer canvas](https://usecomposer.com) via real-time WebSocket sync.
-
-## Development
-
-```bash
-git clone https://github.com/olivergrabner/composer-mcp
-cd composer-mcp
-npm install
-npm run dev        # Watch mode (rebuilds on change)
-npm run build      # Production build
-```
-
-## Links
-
-- [Composer](https://usecomposer.com) - the visual architecture canvas
-- [MCP Protocol](https://modelcontextprotocol.io) - Model Context Protocol spec
-- [Issues](https://github.com/olivergrabner/composer-mcp/issues) - bug reports and feature requests
-
-## License
-
-MIT
+[Composer](https://www.usecomposer.com) is hosted, and free while in beta. Something broken or missing? [Open an issue](https://github.com/OliverGrabner/composer-mcp/issues).
