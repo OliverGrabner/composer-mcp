@@ -1,19 +1,19 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg" />
-    <img src="assets/logo-light.svg" alt="Composer" width="440" />
+    <img src="assets/logo-light.svg" alt="Composer" width="280" />
   </picture>
 </p>
 
-<h3 align="center">MCP server that lets your coding agent draw your codebase as an architecture diagram and keep it up to date.</h3>
+<p align="center">MCP server that lets your coding agent draw your codebase as an architecture diagram and keep it up to date.</p>
 
 <p align="center"><img src="demo.gif" alt="Claude Code draws a repo in Composer. Asked to send emails in the background, it adds a queue, and the queue appears on the diagram." /></p>
 
 <p align="center">
   <a href="https://github.com/OliverGrabner/composer-mcp"><img src="https://img.shields.io/github/stars/OliverGrabner/composer-mcp?style=flat-square&amp;color=E5B650&amp;logo=github&amp;label=Stars" alt="GitHub stars" /></a>
-  <a href="#set-up"><img src="https://img.shields.io/badge/works_with-Claude_Code_%7C_Codex_%7C_Cursor_%7C_Copilot_%7C_Windsurf_%7C_OpenCode_%7C_Antigravity-D4694A?style=flat-square" alt="Works with Claude Code, Codex, Cursor, GitHub Copilot, Windsurf, OpenCode and Antigravity" /></a>
   <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-compatible-0891B2?style=flat-square&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="MCP compatible" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22C55E?style=flat-square" alt="MIT license" /></a>
+  <a href="#set-up"><img src="https://img.shields.io/badge/works_with-Claude_Code_%7C_Codex_%7C_Cursor_%7C_Copilot_%7C_Windsurf_%7C_OpenCode_%7C_Antigravity-D4694A?style=flat-square" alt="Works with Claude Code, Codex, Cursor, GitHub Copilot, Windsurf, OpenCode and Antigravity" /></a>
 </p>
 
 [Open an example](https://www.usecomposer.com/s/lsecSRb8YLZwc_6oQXJ_2w), no account needed.
