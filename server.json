@@ -7,6 +7,7 @@
     "url": "https://github.com/OliverGrabner/composer-mcp",
     "source": "github"
   },
+  "websiteUrl": "https://www.usecomposer.com",
   "version": "0.2.0",
   "remotes": [
     {
