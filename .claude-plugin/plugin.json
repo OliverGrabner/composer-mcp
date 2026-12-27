@@ -1,9 +1,10 @@
 {
   "name": "composer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Keeps the diagram of your system up to date while Claude works. After a task, one line says what is new, with a link to the diagram.",
   "author": { "name": "Composer", "url": "https://usecomposer.com" },
   "homepage": "https://usecomposer.com",
+  "privacyPolicyUrl": "https://www.usecomposer.com/legal#privacy",
   "repository": "https://github.com/OliverGrabner/composer-mcp",
   "license": "MIT",
   "types": "./types/index.d.ts",

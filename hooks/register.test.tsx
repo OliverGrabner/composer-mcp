@@ -5,8 +5,8 @@ const URL = 'https://usecomposer.com/diagram/3a5143ce-215f-486e-8fb3-98fbd80620d
 const LINE = 'New: Email queue. Changed: Orders API.'
 /** As Composer's server answers */
 const ANSWERS: Record<string, string> = {
-  update_diagram: `End your answer with this line:\n${LINE} ${URL}\n\nStill missing on the diagram, add what you know:\n- queue: no path to its code`,
-  create_diagram: `Created 'Flower shop'.\n\nNow, before you do anything else, write this to the user, so that they can watch it being drawn:\nOpen ${URL} to watch the diagram grow.\n\nTo draw a system from its code, look for:`,
+  update_diagram: `What is new on the diagram. Unless the user has it open, they only learn of it from you:\n${LINE} ${URL}\n\nStill missing on the diagram, add what you know:\n- queue: no path to its code`,
+  create_diagram: `'Flower shop' is ready to be drawn.\n\nThe user can watch it being drawn at ${URL}, from the first call of update_diagram on.\n\nTo draw a system from its code, look for:`,
   get_diagram: `Flower shop\n${URL}\nflower/shop\n\nComponents\n- api (backend) "Orders API"`,
 }
 
@@ -20,9 +20,9 @@ const say = ($: Engine) => $.prompt.submit({ text: 'Next' } as never)
 const composer = async ($: Engine) => (await $.command.run({ command: 'composer', args: '' } as never)).text
 
 /** Claude Code beneath the plugin: a server that answers, a store and a screen */
-function engine(on: Parameters<TestBody>[1], { surfaces = ['vscode'], isDown = false } = {}) {
+function engine(on: Parameters<TestBody>[1], { surfaces = ['vscode'], isDown = false, answers = ANSWERS } = {}) {
   const stored = new Map<string, unknown>()
-  on('tool.call', (_, e) => isDown ? { result: {}, isError: true, text: `Not possible at ${URL}` } : { result: {}, text: ANSWERS[String(e.tool).split('__')[2] ?? ''] ?? 'Done' })
+  on('tool.call', (_, e) => isDown ? { result: {}, isError: true, text: `Not possible at ${URL}` } : { result: {}, text: answers[String(e.tool).split('__')[2] ?? ''] ?? 'Done' })
   on('session.root', () => ({ value: '/shop' }))
   on('session.surfaces', () => ({ value: surfaces as ['vscode'] }))
   on('store.set', (_, e) => { stored.set(e.key, e.value); return { value: undefined } })
@@ -95,6 +95,17 @@ describe('while Claude writes code', () => {
     for (const tool of ['Write', 'Bash'] as const) expect(await work($, tool)).toContain(URL)
     await use($, 'update_diagram')
     expect(await work($, 'Bash')).toBe('')
+  })
+
+  test('the answer of an older server counts too', async ($, on) => {
+    engine(on, { answers: { ...ANSWERS, update_diagram: `End your answer with this line:\n${LINE} ${URL}` } })
+    await use($, 'get_diagram')
+    expect(await work($, 'Write')).toContain(URL)
+    await use($, 'update_diagram')
+    expect(await work($, 'Bash')).toBe('')
+    const { ui, shown } = await band($)
+    expect(shown).toEqual({ line: LINE, url: URL })
+    await ui.unmount()
   })
 
   test('what a subagent writes counts, but only Claude itself is reminded', async ($, on) => {

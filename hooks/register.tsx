@@ -4,8 +4,8 @@ import type { EngineInterface, Register, ToolCallResult } from 'claude-code'
 const COMPOSER_TOOL = /^mcp__.+__(get|create|update|show)_diagram$/
 const EDIT_TOOL = /^(Edit|MultiEdit|Write|NotebookEdit)$/
 const DIAGRAM = /https?:\/\/\S+\/diagram\/[0-9a-f-]{36}/
-/** How `update_diagram` begins its answer: "New: Email queue. Changed: Orders API.", and the link */
-const WHAT_IS_NEW = /^End your answer with this line:\n(.+) https?:/
+/** How `update_diagram` begins its answer: "New: Email queue. Changed: Orders API.", and the link. Older servers say "End your answer" */
+const WHAT_IS_NEW = /^(?:What is new on the diagram|End your answer).*:\n(.+) https?:/
 
 const news = atom({ plugin: 'composer', key: 'news' } as const, null, { shape: 'news-2' })
 
